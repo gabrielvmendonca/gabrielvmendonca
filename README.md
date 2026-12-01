@@ -69,19 +69,6 @@
       <p><code>HTML5</code> • <code>CSS3</code> • <code>JavaScript</code> • <code>Figma</code></p>
       <a href="https://github.com/gabrielvmendonca?tab=repositories">Ver repositórios →</a>
     </td>
-    <td width="33%" valign="top">
-      <h4>⚡ WatchDogs (IoT &amp; Desktop)</h4>
-      <p>Sistema de contingência e monitoramento elétrico combinando arquitetura ESP32/UPS com dashboard desktop em estilo cyberpunk.</p>
-      <p><code>Python</code> • <code>PyQt5</code> • <code>IoT</code> • <code>UI/UX</code></p>
-      <a href="https://github.com/gabrielvmendonca?tab=repositories">Ver repositórios →</a>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🎌 NexusMediaDB</h4>
-      <p>Gerenciador desktop de biblioteca de animes com operações CRUD completas, cache local de capas e consumo de API externa.</p>
-      <p><code>Python</code> • <code>PyQt5</code> • <code>SQL Server</code> • <code>REST API</code></p>
-      <a href="https://github.com/gabrielvmendonca?tab=repositories">Ver repositórios →</a>
-    </td>
-  </tr>
 </table>
 
 <br />
