@@ -1,0 +1,60 @@
+<svg width="100%" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; }
+    .panel { fill: #161b22; stroke: #30363d; stroke-width: 1.5; }
+    .grid { stroke: #ffb7c5; stroke-opacity: 0.08; stroke-width: 1; }
+    .tag {
+      font: 700 13px 'Consolas', 'Courier New', monospace;
+      fill: #ff0000;
+      letter-spacing: 3px;
+    }
+    .name {
+      font: 800 52px 'Segoe UI', system-ui, sans-serif;
+      fill: #ffffff;
+      letter-spacing: 3px;
+    }
+    .role {
+      font: 500 20px 'Consolas', 'Courier New', monospace;
+      fill: #ffb7c5;
+    }
+    .status-text {
+      font: 600 13px 'Consolas', 'Courier New', monospace;
+      fill: #c9d1d9;
+    }
+    .accent-bar {
+      fill: #ffb7c5;
+      animation: barExpand 1.4s ease-out forwards;
+    }
+    .red-dot {
+      fill: #ff0000;
+      animation: blink 1.8s infinite ease-in-out;
+    }
+    @keyframes barExpand {
+      from { width: 0px; }
+      to { width: 140px; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+  </style>
+
+  
+  <rect width="1200" height="220" rx="14" class="bg" />
+
+  
+  <path d="M0 44 H1200 M0 88 H1200 M0 132 H1200 M0 176 H1200 M200 0 V220 M400 0 V220 M600 0 V220 M800 0 V220 M1000 0 V220" class="grid" />
+
+  
+  <rect x="24" y="22" width="1152" height="176" rx="10" class="panel" />
+
+  
+  <circle cx="935" cy="54" r="5" class="red-dot" />
+  <text x="950" y="59" class="status-text">OPEN TO WORK // DEV JR</text>
+
+  
+  <text x="56" y="62" class="tag">// SYSTEM.PROFILE.INIT()</text>
+  <text x="54" y="118" class="name">GABRIEL</text>
+  <rect x="56" y="132" width="140" height="4" rx="2" class="accent-bar" />
+  <text x="56" y="166" class="role">Backend &amp; Full Stack Developer  |  Java • Python • Node.js • Flutter</text>
+</svg>
